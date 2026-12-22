@@ -1,0 +1,1617 @@
+{
+ "v": 3,
+ "feed": {
+  "source": "National Rail GTFS (travelwhiz)",
+  "url": "https://github.com/travelwhiz-ltd/GB-Bus-Train-Metro-GTFS",
+  "licence": "CC BY 4.0",
+  "valid_from": "20261213",
+  "valid_to": "20271211",
+  "downloaded": "2026-12-22",
+  "built": "2026-12-22",
+  "window": [
+   "2026-12-22",
+   "2027-02-15"
+  ],
+  "typical_dates": {
+   "we": "2027-02-24",
+   "sa": "2027-04-17",
+   "su": "2027-04-11"
+  }
+ },
+ "groups": 59,
+ "origins": 726,
+ "estates": [
+  "squerryes",
+  "westwell",
+  "oastbrook",
+  "yotes-court",
+  "jojos",
+  "sugrue-south-downs"
+ ],
+ "files": {
+  "squerryes": {
+   "files": {
+    "core-squerryes.json": {
+     "bytes": 214780,
+     "gzip": 69368
+    }
+   },
+   "bytes": 214780,
+   "gzip": 69368
+  },
+  "squerryes-all": {
+   "files": {
+    "b-squerryes-0.json": {
+     "bytes": 72112,
+     "gzip": 17856
+    },
+    "b-squerryes-1.json": {
+     "bytes": 138967,
+     "gzip": 35648
+    },
+    "b-squerryes-2.json": {
+     "bytes": 122477,
+     "gzip": 31213
+    },
+    "b-squerryes-3.json": {
+     "bytes": 150658,
+     "gzip": 40147
+    },
+    "b-squerryes-4.json": {
+     "bytes": 181545,
+     "gzip": 46121
+    },
+    "b-squerryes-5.json": {
+     "bytes": 157834,
+     "gzip": 41892
+    },
+    "b-squerryes-6.json": {
+     "bytes": 167995,
+     "gzip": 44596
+    },
+    "b-squerryes-7.json": {
+     "bytes": 114152,
+     "gzip": 34762
+    },
+    "b-squerryes-8.json": {
+     "bytes": 155125,
+     "gzip": 39308
+    },
+    "b-squerryes-9.json": {
+     "bytes": 184127,
+     "gzip": 44304
+    },
+    "b-squerryes-10.json": {
+     "bytes": 205948,
+     "gzip": 51292
+    },
+    "b-squerryes-11.json": {
+     "bytes": 164070,
+     "gzip": 39861
+    },
+    "b-squerryes-12.json": {
+     "bytes": 143955,
+     "gzip": 38903
+    },
+    "b-squerryes-13.json": {
+     "bytes": 197070,
+     "gzip": 49898
+    },
+    "b-squerryes-14.json": {
+     "bytes": 149556,
+     "gzip": 37525
+    },
+    "b-squerryes-15.json": {
+     "bytes": 155225,
+     "gzip": 39929
+    },
+    "b-squerryes-16.json": {
+     "bytes": 166062,
+     "gzip": 42896
+    },
+    "b-squerryes-17.json": {
+     "bytes": 138957,
+     "gzip": 33297
+    },
+    "b-squerryes-18.json": {
+     "bytes": 175743,
+     "gzip": 41380
+    },
+    "b-squerryes-19.json": {
+     "bytes": 86991,
+     "gzip": 19063
+    },
+    "b-squerryes-20.json": {
+     "bytes": 98721,
+     "gzip": 24016
+    },
+    "b-squerryes-21.json": {
+     "bytes": 126288,
+     "gzip": 29825
+    },
+    "b-squerryes-22.json": {
+     "bytes": 162579,
+     "gzip": 34760
+    },
+    "b-squerryes-23.json": {
+     "bytes": 155075,
+     "gzip": 35282
+    },
+    "b-squerryes-24.json": {
+     "bytes": 145668,
+     "gzip": 30076
+    },
+    "b-squerryes-25.json": {
+     "bytes": 119182,
+     "gzip": 27510
+    },
+    "b-squerryes-26.json": {
+     "bytes": 122478,
+     "gzip": 27043
+    },
+    "b-squerryes-27.json": {
+     "bytes": 130340,
+     "gzip": 29963
+    },
+    "b-squerryes-28.json": {
+     "bytes": 128120,
+     "gzip": 28113
+    },
+    "b-squerryes-29.json": {
+     "bytes": 120131,
+     "gzip": 28709
+    },
+    "b-squerryes-30.json": {
+     "bytes": 41233,
+     "gzip": 10703
+    },
+    "b-squerryes-31.json": {
+     "bytes": 109260,
+     "gzip": 30424
+    },
+    "b-squerryes-32.json": {
+     "bytes": 156180,
+     "gzip": 38189
+    },
+    "b-squerryes-33.json": {
+     "bytes": 152669,
+     "gzip": 36408
+    },
+    "b-squerryes-34.json": {
+     "bytes": 169778,
+     "gzip": 36940
+    },
+    "b-squerryes-35.json": {
+     "bytes": 173520,
+     "gzip": 36468
+    },
+    "b-squerryes-36.json": {
+     "bytes": 138590,
+     "gzip": 31860
+    },
+    "b-squerryes-37.json": {
+     "bytes": 149761,
+     "gzip": 34476
+    },
+    "b-squerryes-38.json": {
+     "bytes": 161043,
+     "gzip": 39046
+    },
+    "b-squerryes-39.json": {
+     "bytes": 151807,
+     "gzip": 37439
+    },
+    "b-squerryes-40.json": {
+     "bytes": 183850,
+     "gzip": 41223
+    },
+    "b-squerryes-41.json": {
+     "bytes": 168714,
+     "gzip": 36063
+    },
+    "b-squerryes-42.json": {
+     "bytes": 197870,
+     "gzip": 40870
+    },
+    "b-squerryes-43.json": {
+     "bytes": 205848,
+     "gzip": 43468
+    },
+    "b-squerryes-44.json": {
+     "bytes": 201406,
+     "gzip": 40511
+    },
+    "b-squerryes-45.json": {
+     "bytes": 132569,
+     "gzip": 36077
+    },
+    "b-squerryes-46.json": {
+     "bytes": 154192,
+     "gzip": 42230
+    },
+    "b-squerryes-47.json": {
+     "bytes": 124903,
+     "gzip": 30554
+    },
+    "b-squerryes-48.json": {
+     "bytes": 82788,
+     "gzip": 20697
+    },
+    "b-squerryes-49.json": {
+     "bytes": 51570,
+     "gzip": 10969
+    },
+    "b-squerryes-50.json": {
+     "bytes": 92950,
+     "gzip": 23426
+    },
+    "b-squerryes-51.json": {
+     "bytes": 25200,
+     "gzip": 6126
+    },
+    "b-squerryes-52.json": {
+     "bytes": 57498,
+     "gzip": 11403
+    },
+    "b-squerryes-53.json": {
+     "bytes": 143844,
+     "gzip": 28741
+    },
+    "b-squerryes-54.json": {
+     "bytes": 147122,
+     "gzip": 26915
+    },
+    "b-squerryes-55.json": {
+     "bytes": 178286,
+     "gzip": 41941
+    },
+    "b-squerryes-56.json": {
+     "bytes": 151509,
+     "gzip": 35365
+    },
+    "b-squerryes-57.json": {
+     "bytes": 161670,
+     "gzip": 36672
+    },
+    "b-squerryes-58.json": {
+     "bytes": 209142,
+     "gzip": 43661
+    },
+    "b-squerryes-59.json": {
+     "bytes": 146397,
+     "gzip": 35457
+    },
+    "b-squerryes-60.json": {
+     "bytes": 91091,
+     "gzip": 21602
+    },
+    "net-squerryes.json": {
+     "bytes": 372688,
+     "gzip": 106958
+    }
+   },
+   "bytes": 9022099,
+   "gzip": 2158070
+  },
+  "westwell": {
+   "files": {
+    "core-westwell.json": {
+     "bytes": 123125,
+     "gzip": 39733
+    }
+   },
+   "bytes": 123125,
+   "gzip": 39733
+  },
+  "westwell-all": {
+   "files": {
+    "b-westwell-0.json": {
+     "bytes": 12772,
+     "gzip": 3247
+    },
+    "b-westwell-1.json": {
+     "bytes": 23384,
+     "gzip": 5845
+    },
+    "b-westwell-2.json": {
+     "bytes": 23409,
+     "gzip": 5938
+    },
+    "b-westwell-3.json": {
+     "bytes": 79655,
+     "gzip": 18751
+    },
+    "b-westwell-4.json": {
+     "bytes": 117553,
+     "gzip": 28048
+    },
+    "b-westwell-5.json": {
+     "bytes": 78939,
+     "gzip": 19171
+    },
+    "b-westwell-6.json": {
+     "bytes": 67219,
+     "gzip": 15443
+    },
+    "b-westwell-7.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-westwell-8.json": {
+     "bytes": 92033,
+     "gzip": 17769
+    },
+    "b-westwell-9.json": {
+     "bytes": 179782,
+     "gzip": 42023
+    },
+    "b-westwell-10.json": {
+     "bytes": 217324,
+     "gzip": 52165
+    },
+    "b-westwell-11.json": {
+     "bytes": 145294,
+     "gzip": 33654
+    },
+    "b-westwell-12.json": {
+     "bytes": 174707,
+     "gzip": 42843
+    },
+    "b-westwell-13.json": {
+     "bytes": 78292,
+     "gzip": 19873
+    },
+    "b-westwell-14.json": {
+     "bytes": 91244,
+     "gzip": 21236
+    },
+    "b-westwell-15.json": {
+     "bytes": 152590,
+     "gzip": 35807
+    },
+    "b-westwell-16.json": {
+     "bytes": 117243,
+     "gzip": 26013
+    },
+    "b-westwell-17.json": {
+     "bytes": 106989,
+     "gzip": 23631
+    },
+    "b-westwell-18.json": {
+     "bytes": 201088,
+     "gzip": 46908
+    },
+    "b-westwell-19.json": {
+     "bytes": 122732,
+     "gzip": 26421
+    },
+    "b-westwell-20.json": {
+     "bytes": 131564,
+     "gzip": 33514
+    },
+    "b-westwell-21.json": {
+     "bytes": 161119,
+     "gzip": 35902
+    },
+    "b-westwell-22.json": {
+     "bytes": 127511,
+     "gzip": 28769
+    },
+    "b-westwell-23.json": {
+     "bytes": 127041,
+     "gzip": 25253
+    },
+    "b-westwell-24.json": {
+     "bytes": 64438,
+     "gzip": 11512
+    },
+    "b-westwell-25.json": {
+     "bytes": 104349,
+     "gzip": 20433
+    },
+    "b-westwell-26.json": {
+     "bytes": 108345,
+     "gzip": 22958
+    },
+    "b-westwell-27.json": {
+     "bytes": 115663,
+     "gzip": 25965
+    },
+    "b-westwell-28.json": {
+     "bytes": 62238,
+     "gzip": 12723
+    },
+    "b-westwell-29.json": {
+     "bytes": 69840,
+     "gzip": 14623
+    },
+    "b-westwell-30.json": {
+     "bytes": 14213,
+     "gzip": 3830
+    },
+    "b-westwell-31.json": {
+     "bytes": 43468,
+     "gzip": 10910
+    },
+    "b-westwell-32.json": {
+     "bytes": 82751,
+     "gzip": 20070
+    },
+    "b-westwell-33.json": {
+     "bytes": 164176,
+     "gzip": 39655
+    },
+    "b-westwell-34.json": {
+     "bytes": 147698,
+     "gzip": 32407
+    },
+    "b-westwell-35.json": {
+     "bytes": 134833,
+     "gzip": 27617
+    },
+    "b-westwell-36.json": {
+     "bytes": 96690,
+     "gzip": 21777
+    },
+    "b-westwell-37.json": {
+     "bytes": 121559,
+     "gzip": 27718
+    },
+    "b-westwell-38.json": {
+     "bytes": 81440,
+     "gzip": 20360
+    },
+    "b-westwell-39.json": {
+     "bytes": 104745,
+     "gzip": 24686
+    },
+    "b-westwell-40.json": {
+     "bytes": 137265,
+     "gzip": 30454
+    },
+    "b-westwell-41.json": {
+     "bytes": 110776,
+     "gzip": 21615
+    },
+    "b-westwell-42.json": {
+     "bytes": 102696,
+     "gzip": 21682
+    },
+    "b-westwell-43.json": {
+     "bytes": 144987,
+     "gzip": 28739
+    },
+    "b-westwell-44.json": {
+     "bytes": 116966,
+     "gzip": 25449
+    },
+    "b-westwell-45.json": {
+     "bytes": 68058,
+     "gzip": 16939
+    },
+    "b-westwell-46.json": {
+     "bytes": 59719,
+     "gzip": 15504
+    },
+    "b-westwell-47.json": {
+     "bytes": 60212,
+     "gzip": 13328
+    },
+    "b-westwell-48.json": {
+     "bytes": 36377,
+     "gzip": 8666
+    },
+    "b-westwell-49.json": {
+     "bytes": 406,
+     "gzip": 198
+    },
+    "b-westwell-50.json": {
+     "bytes": 17852,
+     "gzip": 4791
+    },
+    "b-westwell-51.json": {
+     "bytes": 2239,
+     "gzip": 844
+    },
+    "b-westwell-52.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-westwell-53.json": {
+     "bytes": 54700,
+     "gzip": 13800
+    },
+    "b-westwell-54.json": {
+     "bytes": 54941,
+     "gzip": 12070
+    },
+    "b-westwell-55.json": {
+     "bytes": 51227,
+     "gzip": 14190
+    },
+    "b-westwell-56.json": {
+     "bytes": 72466,
+     "gzip": 20532
+    },
+    "b-westwell-57.json": {
+     "bytes": 82174,
+     "gzip": 21584
+    },
+    "b-westwell-58.json": {
+     "bytes": 121770,
+     "gzip": 30154
+    },
+    "b-westwell-59.json": {
+     "bytes": 65124,
+     "gzip": 19022
+    },
+    "b-westwell-60.json": {
+     "bytes": 38003,
+     "gzip": 10394
+    },
+    "net-westwell.json": {
+     "bytes": 303259,
+     "gzip": 87672
+    }
+   },
+   "bytes": 5847183,
+   "gzip": 1363171
+  },
+  "oastbrook": {
+   "files": {
+    "core-oastbrook.json": {
+     "bytes": 94473,
+     "gzip": 34967
+    }
+   },
+   "bytes": 94473,
+   "gzip": 34967
+  },
+  "oastbrook-all": {
+   "files": {
+    "b-oastbrook-0.json": {
+     "bytes": 5612,
+     "gzip": 1460
+    },
+    "b-oastbrook-1.json": {
+     "bytes": 17072,
+     "gzip": 4425
+    },
+    "b-oastbrook-2.json": {
+     "bytes": 13530,
+     "gzip": 3356
+    },
+    "b-oastbrook-3.json": {
+     "bytes": 62721,
+     "gzip": 15227
+    },
+    "b-oastbrook-4.json": {
+     "bytes": 80106,
+     "gzip": 20137
+    },
+    "b-oastbrook-5.json": {
+     "bytes": 49086,
+     "gzip": 11008
+    },
+    "b-oastbrook-6.json": {
+     "bytes": 40236,
+     "gzip": 9123
+    },
+    "b-oastbrook-7.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-oastbrook-8.json": {
+     "bytes": 53419,
+     "gzip": 11116
+    },
+    "b-oastbrook-9.json": {
+     "bytes": 157944,
+     "gzip": 40248
+    },
+    "b-oastbrook-10.json": {
+     "bytes": 153030,
+     "gzip": 40195
+    },
+    "b-oastbrook-11.json": {
+     "bytes": 99110,
+     "gzip": 28475
+    },
+    "b-oastbrook-12.json": {
+     "bytes": 112599,
+     "gzip": 31439
+    },
+    "b-oastbrook-13.json": {
+     "bytes": 28978,
+     "gzip": 11049
+    },
+    "b-oastbrook-14.json": {
+     "bytes": 45586,
+     "gzip": 11180
+    },
+    "b-oastbrook-15.json": {
+     "bytes": 101575,
+     "gzip": 25752
+    },
+    "b-oastbrook-16.json": {
+     "bytes": 71080,
+     "gzip": 16069
+    },
+    "b-oastbrook-17.json": {
+     "bytes": 77147,
+     "gzip": 17181
+    },
+    "b-oastbrook-18.json": {
+     "bytes": 120187,
+     "gzip": 30370
+    },
+    "b-oastbrook-19.json": {
+     "bytes": 66039,
+     "gzip": 13752
+    },
+    "b-oastbrook-20.json": {
+     "bytes": 75714,
+     "gzip": 18721
+    },
+    "b-oastbrook-21.json": {
+     "bytes": 93070,
+     "gzip": 21798
+    },
+    "b-oastbrook-22.json": {
+     "bytes": 58439,
+     "gzip": 14519
+    },
+    "b-oastbrook-23.json": {
+     "bytes": 76701,
+     "gzip": 16813
+    },
+    "b-oastbrook-24.json": {
+     "bytes": 36318,
+     "gzip": 7071
+    },
+    "b-oastbrook-25.json": {
+     "bytes": 69763,
+     "gzip": 14744
+    },
+    "b-oastbrook-26.json": {
+     "bytes": 74159,
+     "gzip": 17028
+    },
+    "b-oastbrook-27.json": {
+     "bytes": 87884,
+     "gzip": 20004
+    },
+    "b-oastbrook-28.json": {
+     "bytes": 43746,
+     "gzip": 9134
+    },
+    "b-oastbrook-29.json": {
+     "bytes": 50094,
+     "gzip": 10501
+    },
+    "b-oastbrook-30.json": {
+     "bytes": 11914,
+     "gzip": 3086
+    },
+    "b-oastbrook-31.json": {
+     "bytes": 31674,
+     "gzip": 7889
+    },
+    "b-oastbrook-32.json": {
+     "bytes": 72719,
+     "gzip": 16552
+    },
+    "b-oastbrook-33.json": {
+     "bytes": 101706,
+     "gzip": 23980
+    },
+    "b-oastbrook-34.json": {
+     "bytes": 71609,
+     "gzip": 19089
+    },
+    "b-oastbrook-35.json": {
+     "bytes": 70043,
+     "gzip": 17028
+    },
+    "b-oastbrook-36.json": {
+     "bytes": 71626,
+     "gzip": 19246
+    },
+    "b-oastbrook-37.json": {
+     "bytes": 83776,
+     "gzip": 21693
+    },
+    "b-oastbrook-38.json": {
+     "bytes": 51884,
+     "gzip": 13485
+    },
+    "b-oastbrook-39.json": {
+     "bytes": 58423,
+     "gzip": 15049
+    },
+    "b-oastbrook-40.json": {
+     "bytes": 55436,
+     "gzip": 14396
+    },
+    "b-oastbrook-41.json": {
+     "bytes": 66638,
+     "gzip": 14285
+    },
+    "b-oastbrook-42.json": {
+     "bytes": 41079,
+     "gzip": 10565
+    },
+    "b-oastbrook-43.json": {
+     "bytes": 63171,
+     "gzip": 14460
+    },
+    "b-oastbrook-44.json": {
+     "bytes": 46002,
+     "gzip": 10689
+    },
+    "b-oastbrook-45.json": {
+     "bytes": 56925,
+     "gzip": 14000
+    },
+    "b-oastbrook-46.json": {
+     "bytes": 44761,
+     "gzip": 11130
+    },
+    "b-oastbrook-47.json": {
+     "bytes": 48882,
+     "gzip": 11374
+    },
+    "b-oastbrook-48.json": {
+     "bytes": 30140,
+     "gzip": 7043
+    },
+    "b-oastbrook-49.json": {
+     "bytes": 1864,
+     "gzip": 558
+    },
+    "b-oastbrook-50.json": {
+     "bytes": 32678,
+     "gzip": 7971
+    },
+    "b-oastbrook-51.json": {
+     "bytes": 4000,
+     "gzip": 1210
+    },
+    "b-oastbrook-52.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-oastbrook-53.json": {
+     "bytes": 32886,
+     "gzip": 8745
+    },
+    "b-oastbrook-54.json": {
+     "bytes": 71247,
+     "gzip": 16288
+    },
+    "b-oastbrook-55.json": {
+     "bytes": 102577,
+     "gzip": 27156
+    },
+    "b-oastbrook-56.json": {
+     "bytes": 91695,
+     "gzip": 23888
+    },
+    "b-oastbrook-57.json": {
+     "bytes": 90553,
+     "gzip": 22057
+    },
+    "b-oastbrook-58.json": {
+     "bytes": 91979,
+     "gzip": 23083
+    },
+    "b-oastbrook-59.json": {
+     "bytes": 82907,
+     "gzip": 22487
+    },
+    "b-oastbrook-60.json": {
+     "bytes": 50303,
+     "gzip": 13003
+    },
+    "net-oastbrook.json": {
+     "bytes": 262102,
+     "gzip": 79378
+    }
+   },
+   "bytes": 4014180,
+   "gzip": 1002834
+  },
+  "yotes-court": {
+   "files": {
+    "core-yotes-court.json": {
+     "bytes": 136726,
+     "gzip": 41047
+    }
+   },
+   "bytes": 136726,
+   "gzip": 41047
+  },
+  "yotes-court-all": {
+   "files": {
+    "b-yotes-court-0.json": {
+     "bytes": 11894,
+     "gzip": 2790
+    },
+    "b-yotes-court-1.json": {
+     "bytes": 19061,
+     "gzip": 4682
+    },
+    "b-yotes-court-2.json": {
+     "bytes": 14587,
+     "gzip": 3611
+    },
+    "b-yotes-court-3.json": {
+     "bytes": 70148,
+     "gzip": 15457
+    },
+    "b-yotes-court-4.json": {
+     "bytes": 77704,
+     "gzip": 17043
+    },
+    "b-yotes-court-5.json": {
+     "bytes": 32471,
+     "gzip": 7683
+    },
+    "b-yotes-court-6.json": {
+     "bytes": 29308,
+     "gzip": 6912
+    },
+    "b-yotes-court-7.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-yotes-court-8.json": {
+     "bytes": 41819,
+     "gzip": 7799
+    },
+    "b-yotes-court-9.json": {
+     "bytes": 136630,
+     "gzip": 28009
+    },
+    "b-yotes-court-10.json": {
+     "bytes": 152996,
+     "gzip": 32348
+    },
+    "b-yotes-court-11.json": {
+     "bytes": 100158,
+     "gzip": 22541
+    },
+    "b-yotes-court-12.json": {
+     "bytes": 156249,
+     "gzip": 32760
+    },
+    "b-yotes-court-13.json": {
+     "bytes": 113551,
+     "gzip": 26171
+    },
+    "b-yotes-court-14.json": {
+     "bytes": 67862,
+     "gzip": 14975
+    },
+    "b-yotes-court-15.json": {
+     "bytes": 121064,
+     "gzip": 23787
+    },
+    "b-yotes-court-16.json": {
+     "bytes": 52050,
+     "gzip": 11079
+    },
+    "b-yotes-court-17.json": {
+     "bytes": 61150,
+     "gzip": 11980
+    },
+    "b-yotes-court-18.json": {
+     "bytes": 183270,
+     "gzip": 34737
+    },
+    "b-yotes-court-19.json": {
+     "bytes": 113395,
+     "gzip": 21221
+    },
+    "b-yotes-court-20.json": {
+     "bytes": 121269,
+     "gzip": 25040
+    },
+    "b-yotes-court-21.json": {
+     "bytes": 147082,
+     "gzip": 26460
+    },
+    "b-yotes-court-22.json": {
+     "bytes": 122280,
+     "gzip": 23194
+    },
+    "b-yotes-court-23.json": {
+     "bytes": 59839,
+     "gzip": 11387
+    },
+    "b-yotes-court-24.json": {
+     "bytes": 28075,
+     "gzip": 4767
+    },
+    "b-yotes-court-25.json": {
+     "bytes": 43320,
+     "gzip": 8142
+    },
+    "b-yotes-court-26.json": {
+     "bytes": 49055,
+     "gzip": 10175
+    },
+    "b-yotes-court-27.json": {
+     "bytes": 61529,
+     "gzip": 12489
+    },
+    "b-yotes-court-28.json": {
+     "bytes": 27392,
+     "gzip": 5335
+    },
+    "b-yotes-court-29.json": {
+     "bytes": 29247,
+     "gzip": 6006
+    },
+    "b-yotes-court-30.json": {
+     "bytes": 5093,
+     "gzip": 1495
+    },
+    "b-yotes-court-31.json": {
+     "bytes": 31283,
+     "gzip": 7360
+    },
+    "b-yotes-court-32.json": {
+     "bytes": 107223,
+     "gzip": 20263
+    },
+    "b-yotes-court-33.json": {
+     "bytes": 164386,
+     "gzip": 31132
+    },
+    "b-yotes-court-34.json": {
+     "bytes": 145393,
+     "gzip": 25891
+    },
+    "b-yotes-court-35.json": {
+     "bytes": 108228,
+     "gzip": 18023
+    },
+    "b-yotes-court-36.json": {
+     "bytes": 92841,
+     "gzip": 16891
+    },
+    "b-yotes-court-37.json": {
+     "bytes": 106876,
+     "gzip": 19297
+    },
+    "b-yotes-court-38.json": {
+     "bytes": 62860,
+     "gzip": 12950
+    },
+    "b-yotes-court-39.json": {
+     "bytes": 102813,
+     "gzip": 20061
+    },
+    "b-yotes-court-40.json": {
+     "bytes": 117877,
+     "gzip": 22465
+    },
+    "b-yotes-court-41.json": {
+     "bytes": 79950,
+     "gzip": 14546
+    },
+    "b-yotes-court-42.json": {
+     "bytes": 96204,
+     "gzip": 17702
+    },
+    "b-yotes-court-43.json": {
+     "bytes": 133460,
+     "gzip": 24573
+    },
+    "b-yotes-court-44.json": {
+     "bytes": 89730,
+     "gzip": 17278
+    },
+    "b-yotes-court-45.json": {
+     "bytes": 67224,
+     "gzip": 15749
+    },
+    "b-yotes-court-46.json": {
+     "bytes": 40516,
+     "gzip": 9573
+    },
+    "b-yotes-court-47.json": {
+     "bytes": 39896,
+     "gzip": 8704
+    },
+    "b-yotes-court-48.json": {
+     "bytes": 23053,
+     "gzip": 5792
+    },
+    "b-yotes-court-49.json": {
+     "bytes": 1836,
+     "gzip": 614
+    },
+    "b-yotes-court-50.json": {
+     "bytes": 17571,
+     "gzip": 4348
+    },
+    "b-yotes-court-51.json": {
+     "bytes": 2352,
+     "gzip": 808
+    },
+    "b-yotes-court-52.json": {
+     "bytes": 161,
+     "gzip": 121
+    },
+    "b-yotes-court-53.json": {
+     "bytes": 67922,
+     "gzip": 16345
+    },
+    "b-yotes-court-54.json": {
+     "bytes": 51846,
+     "gzip": 10800
+    },
+    "b-yotes-court-55.json": {
+     "bytes": 63618,
+     "gzip": 14955
+    },
+    "b-yotes-court-56.json": {
+     "bytes": 73896,
+     "gzip": 18612
+    },
+    "b-yotes-court-57.json": {
+     "bytes": 75130,
+     "gzip": 17260
+    },
+    "b-yotes-court-58.json": {
+     "bytes": 82335,
+     "gzip": 18124
+    },
+    "b-yotes-court-59.json": {
+     "bytes": 81361,
+     "gzip": 20737
+    },
+    "b-yotes-court-60.json": {
+     "bytes": 54770,
+     "gzip": 14039
+    },
+    "net-yotes-court.json": {
+     "bytes": 325089,
+     "gzip": 91677
+    }
+   },
+   "bytes": 4757266,
+   "gzip": 996803
+  },
+  "jojos": {
+   "files": {
+    "core-jojos.json": {
+     "bytes": 88775,
+     "gzip": 35172
+    }
+   },
+   "bytes": 88775,
+   "gzip": 35172
+  },
+  "jojos-all": {
+   "files": {
+    "b-jojos-0.json": {
+     "bytes": 17426,
+     "gzip": 6657
+    },
+    "b-jojos-1.json": {
+     "bytes": 27575,
+     "gzip": 10890
+    },
+    "b-jojos-2.json": {
+     "bytes": 24019,
+     "gzip": 9082
+    },
+    "b-jojos-3.json": {
+     "bytes": 30812,
+     "gzip": 11873
+    },
+    "b-jojos-4.json": {
+     "bytes": 34750,
+     "gzip": 12968
+    },
+    "b-jojos-5.json": {
+     "bytes": 41239,
+     "gzip": 14988
+    },
+    "b-jojos-6.json": {
+     "bytes": 50122,
+     "gzip": 17940
+    },
+    "b-jojos-7.json": {
+     "bytes": 68261,
+     "gzip": 25534
+    },
+    "b-jojos-8.json": {
+     "bytes": 78236,
+     "gzip": 25022
+    },
+    "b-jojos-9.json": {
+     "bytes": 54446,
+     "gzip": 17697
+    },
+    "b-jojos-10.json": {
+     "bytes": 50545,
+     "gzip": 16174
+    },
+    "b-jojos-11.json": {
+     "bytes": 14041,
+     "gzip": 4847
+    },
+    "b-jojos-12.json": {
+     "bytes": 38753,
+     "gzip": 12202
+    },
+    "b-jojos-13.json": {
+     "bytes": 12732,
+     "gzip": 4214
+    },
+    "b-jojos-14.json": {
+     "bytes": 11616,
+     "gzip": 4059
+    },
+    "b-jojos-15.json": {
+     "bytes": 43376,
+     "gzip": 14437
+    },
+    "b-jojos-16.json": {
+     "bytes": 48527,
+     "gzip": 17754
+    },
+    "b-jojos-17.json": {
+     "bytes": 35889,
+     "gzip": 12213
+    },
+    "b-jojos-18.json": {
+     "bytes": 54793,
+     "gzip": 18541
+    },
+    "b-jojos-19.json": {
+     "bytes": 14740,
+     "gzip": 4275
+    },
+    "b-jojos-20.json": {
+     "bytes": 27179,
+     "gzip": 8983
+    },
+    "b-jojos-21.json": {
+     "bytes": 24070,
+     "gzip": 7851
+    },
+    "b-jojos-22.json": {
+     "bytes": 8662,
+     "gzip": 2848
+    },
+    "b-jojos-23.json": {
+     "bytes": 76395,
+     "gzip": 22149
+    },
+    "b-jojos-24.json": {
+     "bytes": 73293,
+     "gzip": 24660
+    },
+    "b-jojos-25.json": {
+     "bytes": 34083,
+     "gzip": 11442
+    },
+    "b-jojos-26.json": {
+     "bytes": 34680,
+     "gzip": 12197
+    },
+    "b-jojos-27.json": {
+     "bytes": 50242,
+     "gzip": 15870
+    },
+    "b-jojos-28.json": {
+     "bytes": 58616,
+     "gzip": 19159
+    },
+    "b-jojos-29.json": {
+     "bytes": 51662,
+     "gzip": 16327
+    },
+    "b-jojos-30.json": {
+     "bytes": 12695,
+     "gzip": 4667
+    },
+    "b-jojos-31.json": {
+     "bytes": 15668,
+     "gzip": 5425
+    },
+    "b-jojos-32.json": {
+     "bytes": 11060,
+     "gzip": 3780
+    },
+    "b-jojos-33.json": {
+     "bytes": 45196,
+     "gzip": 13635
+    },
+    "b-jojos-34.json": {
+     "bytes": 20644,
+     "gzip": 5744
+    },
+    "b-jojos-35.json": {
+     "bytes": 43461,
+     "gzip": 9869
+    },
+    "b-jojos-36.json": {
+     "bytes": 28692,
+     "gzip": 9180
+    },
+    "b-jojos-37.json": {
+     "bytes": 39338,
+     "gzip": 10361
+    },
+    "b-jojos-38.json": {
+     "bytes": 77020,
+     "gzip": 24319
+    },
+    "b-jojos-39.json": {
+     "bytes": 33435,
+     "gzip": 8719
+    },
+    "b-jojos-40.json": {
+     "bytes": 14095,
+     "gzip": 3597
+    },
+    "b-jojos-41.json": {
+     "bytes": 58610,
+     "gzip": 14026
+    },
+    "b-jojos-42.json": {
+     "bytes": 16620,
+     "gzip": 4630
+    },
+    "b-jojos-43.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-44.json": {
+     "bytes": 17929,
+     "gzip": 4891
+    },
+    "b-jojos-45.json": {
+     "bytes": 28651,
+     "gzip": 9590
+    },
+    "b-jojos-46.json": {
+     "bytes": 39690,
+     "gzip": 11736
+    },
+    "b-jojos-47.json": {
+     "bytes": 41127,
+     "gzip": 10158
+    },
+    "b-jojos-48.json": {
+     "bytes": 34188,
+     "gzip": 10001
+    },
+    "b-jojos-49.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-50.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-51.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-52.json": {
+     "bytes": 27134,
+     "gzip": 6520
+    },
+    "b-jojos-53.json": {
+     "bytes": 17266,
+     "gzip": 4261
+    },
+    "b-jojos-54.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-55.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-56.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-57.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-58.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-59.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "b-jojos-60.json": {
+     "bytes": 18,
+     "gzip": 38
+    },
+    "net-jojos.json": {
+     "bytes": 180346,
+     "gzip": 61442
+    }
+   },
+   "bytes": 1993843,
+   "gzip": 639822
+  },
+  "sugrue-south-downs": {
+   "files": {
+    "core-sugrue-south-downs.json": {
+     "bytes": 255920,
+     "gzip": 78449
+    }
+   },
+   "bytes": 255920,
+   "gzip": 78449
+  },
+  "sugrue-south-downs-all": {
+   "files": {
+    "b-sugrue-south-downs-0.json": {
+     "bytes": 115351,
+     "gzip": 29564
+    },
+    "b-sugrue-south-downs-1.json": {
+     "bytes": 162275,
+     "gzip": 44549
+    },
+    "b-sugrue-south-downs-2.json": {
+     "bytes": 183868,
+     "gzip": 48168
+    },
+    "b-sugrue-south-downs-3.json": {
+     "bytes": 140657,
+     "gzip": 39507
+    },
+    "b-sugrue-south-downs-4.json": {
+     "bytes": 216863,
+     "gzip": 58291
+    },
+    "b-sugrue-south-downs-5.json": {
+     "bytes": 251809,
+     "gzip": 65494
+    },
+    "b-sugrue-south-downs-6.json": {
+     "bytes": 194916,
+     "gzip": 51277
+    },
+    "b-sugrue-south-downs-7.json": {
+     "bytes": 144322,
+     "gzip": 44250
+    },
+    "b-sugrue-south-downs-8.json": {
+     "bytes": 215310,
+     "gzip": 51806
+    },
+    "b-sugrue-south-downs-9.json": {
+     "bytes": 142669,
+     "gzip": 36787
+    },
+    "b-sugrue-south-downs-10.json": {
+     "bytes": 126267,
+     "gzip": 34134
+    },
+    "b-sugrue-south-downs-11.json": {
+     "bytes": 110239,
+     "gzip": 30098
+    },
+    "b-sugrue-south-downs-12.json": {
+     "bytes": 83595,
+     "gzip": 22613
+    },
+    "b-sugrue-south-downs-13.json": {
+     "bytes": 139155,
+     "gzip": 38027
+    },
+    "b-sugrue-south-downs-14.json": {
+     "bytes": 192783,
+     "gzip": 48141
+    },
+    "b-sugrue-south-downs-15.json": {
+     "bytes": 135750,
+     "gzip": 34644
+    },
+    "b-sugrue-south-downs-16.json": {
+     "bytes": 238880,
+     "gzip": 58729
+    },
+    "b-sugrue-south-downs-17.json": {
+     "bytes": 192556,
+     "gzip": 45962
+    },
+    "b-sugrue-south-downs-18.json": {
+     "bytes": 191766,
+     "gzip": 43223
+    },
+    "b-sugrue-south-downs-19.json": {
+     "bytes": 133683,
+     "gzip": 27889
+    },
+    "b-sugrue-south-downs-20.json": {
+     "bytes": 123306,
+     "gzip": 30214
+    },
+    "b-sugrue-south-downs-21.json": {
+     "bytes": 178329,
+     "gzip": 39669
+    },
+    "b-sugrue-south-downs-22.json": {
+     "bytes": 223388,
+     "gzip": 45983
+    },
+    "b-sugrue-south-downs-23.json": {
+     "bytes": 251600,
+     "gzip": 51777
+    },
+    "b-sugrue-south-downs-24.json": {
+     "bytes": 191911,
+     "gzip": 39269
+    },
+    "b-sugrue-south-downs-25.json": {
+     "bytes": 192394,
+     "gzip": 39230
+    },
+    "b-sugrue-south-downs-26.json": {
+     "bytes": 199452,
+     "gzip": 41936
+    },
+    "b-sugrue-south-downs-27.json": {
+     "bytes": 235740,
+     "gzip": 49627
+    },
+    "b-sugrue-south-downs-28.json": {
+     "bytes": 185646,
+     "gzip": 39381
+    },
+    "b-sugrue-south-downs-29.json": {
+     "bytes": 191204,
+     "gzip": 43571
+    },
+    "b-sugrue-south-downs-30.json": {
+     "bytes": 52626,
+     "gzip": 15128
+    },
+    "b-sugrue-south-downs-31.json": {
+     "bytes": 165604,
+     "gzip": 43303
+    },
+    "b-sugrue-south-downs-32.json": {
+     "bytes": 187022,
+     "gzip": 43583
+    },
+    "b-sugrue-south-downs-33.json": {
+     "bytes": 212172,
+     "gzip": 48932
+    },
+    "b-sugrue-south-downs-34.json": {
+     "bytes": 219281,
+     "gzip": 45376
+    },
+    "b-sugrue-south-downs-35.json": {
+     "bytes": 226726,
+     "gzip": 44464
+    },
+    "b-sugrue-south-downs-36.json": {
+     "bytes": 223169,
+     "gzip": 45830
+    },
+    "b-sugrue-south-downs-37.json": {
+     "bytes": 255581,
+     "gzip": 55066
+    },
+    "b-sugrue-south-downs-38.json": {
+     "bytes": 215850,
+     "gzip": 49799
+    },
+    "b-sugrue-south-downs-39.json": {
+     "bytes": 170203,
+     "gzip": 39548
+    },
+    "b-sugrue-south-downs-40.json": {
+     "bytes": 195043,
+     "gzip": 39898
+    },
+    "b-sugrue-south-downs-41.json": {
+     "bytes": 241051,
+     "gzip": 46674
+    },
+    "b-sugrue-south-downs-42.json": {
+     "bytes": 225332,
+     "gzip": 44085
+    },
+    "b-sugrue-south-downs-43.json": {
+     "bytes": 261759,
+     "gzip": 49060
+    },
+    "b-sugrue-south-downs-44.json": {
+     "bytes": 186281,
+     "gzip": 36516
+    },
+    "b-sugrue-south-downs-45.json": {
+     "bytes": 182236,
+     "gzip": 46376
+    },
+    "b-sugrue-south-downs-46.json": {
+     "bytes": 197022,
+     "gzip": 50459
+    },
+    "b-sugrue-south-downs-47.json": {
+     "bytes": 182418,
+     "gzip": 40648
+    },
+    "b-sugrue-south-downs-48.json": {
+     "bytes": 125388,
+     "gzip": 30675
+    },
+    "b-sugrue-south-downs-49.json": {
+     "bytes": 66941,
+     "gzip": 14645
+    },
+    "b-sugrue-south-downs-50.json": {
+     "bytes": 98388,
+     "gzip": 23687
+    },
+    "b-sugrue-south-downs-51.json": {
+     "bytes": 40702,
+     "gzip": 10078
+    },
+    "b-sugrue-south-downs-52.json": {
+     "bytes": 73782,
+     "gzip": 16040
+    },
+    "b-sugrue-south-downs-53.json": {
+     "bytes": 169862,
+     "gzip": 35056
+    },
+    "b-sugrue-south-downs-54.json": {
+     "bytes": 164305,
+     "gzip": 31510
+    },
+    "b-sugrue-south-downs-55.json": {
+     "bytes": 207536,
+     "gzip": 48829
+    },
+    "b-sugrue-south-downs-56.json": {
+     "bytes": 181794,
+     "gzip": 43806
+    },
+    "b-sugrue-south-downs-57.json": {
+     "bytes": 190035,
+     "gzip": 42972
+    },
+    "b-sugrue-south-downs-58.json": {
+     "bytes": 199553,
+     "gzip": 42091
+    },
+    "b-sugrue-south-downs-59.json": {
+     "bytes": 150613,
+     "gzip": 38445
+    },
+    "b-sugrue-south-downs-60.json": {
+     "bytes": 108519,
+     "gzip": 25804
+    },
+    "net-sugrue-south-downs.json": {
+     "bytes": 360694,
+     "gzip": 109638
+    }
+   },
+   "bytes": 11023172,
+   "gzip": 2571831
+  }
+ }
+}
